@@ -174,7 +174,3 @@ class ArchitectureTest {
 ```
 
 Se alguém importar `infra` dentro de `domain`, o build quebra. Arquitetura protegida sem depender de review manual pegar o desvio.
-
-## 10. Pontos em aberto / para revisitar
-
-- Aprofundar Modular Monolith quando chegar no capítulo de estilos (ed.2, Cap. 11).
